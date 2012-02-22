@@ -18,6 +18,7 @@
 ## Resources
 
   * [Download - pyscripter](http://code.google.com/p/pyscripter/downloads/list)
+  * [Previous wiki @ Google Code](http://code.google.com/p/bonga-bonga/w/list)
 
 ## Versioning
   * [A Visual Guide to Version Control](http://betterexplained.com/articles/a-visual-guide-to-version-control/)
