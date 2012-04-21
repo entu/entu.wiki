@@ -1,0 +1,24 @@
+E-Learning is generic object for e-learning materials
+
+h2. E-Learning
+
+| name        | Text           | The name of the item. |
+| description | Text           | A short description of the item. |
+| media       | Key list       | An images and or videos of the item. |
+| url         | URL list       | URL's of the item. |
+| article     | Key list       | Articles's of the item. |
+
+h2. Article
+
+| name        | Text           | The name of the item. |
+| description | Text           | A short description of the item. |
+| type        | section/article |  |
+| media       | Key list       | An images and or videos of the item. |
+| url         | URL list       | URL's of the item. |
+| article     | Key list       | Articles's of the item. |
+
+h3. Media
+
+| name        | Text           | The name of the item. |
+| description | Text           | A short description of the item. |
+| file        | blobstore list | URL's of the item. |
