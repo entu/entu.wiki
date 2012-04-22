@@ -14,7 +14,7 @@ h2. Article
 
 | name        | Text            | The name of the item. |
 | description | Text            | A short description of the item. |
-| type        | chapter/section/article | Different levels of structuring will later appear in ToC. |
+| type        | chapter/section | Different levels of structuring will later appear in ToC. |
 | contents    | Text            | Contents of the article in Markdown or Textile. |
 | media       | Key list        | Reference to image(s) / video(s) of the item. |
 | url         | URL list        | URL's of the item. |
