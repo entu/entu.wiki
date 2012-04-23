@@ -1,6 +1,6 @@
-E-Learning is convention for defining e-learning materials
+Publication is convention for defining e-learning materials
 
-h2. E-Learning
+h2. Publication
 
 | name        | Text            | The name of the item. |
 | description | Text            | A short description of the item. |
