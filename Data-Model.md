@@ -26,6 +26,7 @@ Interesting example: [Kalido Generic Data Modeling](http://www.dama-nj.org/prese
 * **Entity** - reference to entity this property belongs to
 * **Relationship** - reference to relationship this property belongs to
 * **Language** - if property is specific to any language, name of that language is put here. When left empty the value of property is considered language agnostic
+* **Ordinal** - In case of list-property values of list are ordered
 * **Value** - Different types of values could be stored here:
   * string
   * text
