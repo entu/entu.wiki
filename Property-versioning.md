@@ -33,7 +33,7 @@ Let's just ignore those rare cases and stick with microscopic risk of overwrited
 - A starts editing session for property id=1 (by changing the value), new version id=2 is created. Original is referenced ref_id=1;
 - B starts editing session for property id=1 (by changing the value), new version id=3 is created. Original is referenced ref_id=1;
 - A commits an edit, create date is added to id=2 and original is marked as deleted (or changed or replaced or whatever). C sees updated version id=2;
-- B commits an edit, new version id=3 is created with later create-date. As original is already marked as updated, replacement value id=2 is retrieved and referenced ref_id=2. C sees updated version id=3;
+- B commits an edit, new version id=3 is created with later create-date. As original is already marked as updated, replacement value id=2 is retrieved and referenced ref_id=2. C sees updated version id=3.
 
 Now nobody has to resolve any conflict and both updates are visible in property's change log.  
 Entity's changelog could be easily compiled by querying properties ordered by create date and joined via ref_id.
