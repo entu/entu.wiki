@@ -3,7 +3,7 @@
   * [Andris Reinman - Google App Engine](http://tahvel.info/google_app_engine) 
   * [Python Development (with Eclipse)](http://www.vogella.de/articles/GoogleAppEngine/article.html)
   * [About GAE](http://code.google.com/intl/en/appengine/docs/whatisgoogleappengine.html)
-  * [Local setup][local-setup]
+  * [Local setup](local-setup)
 
 ## AppEngine demos
 
