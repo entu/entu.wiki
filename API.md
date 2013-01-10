@@ -1,5 +1,4 @@
-**Methods can be accessed via _http://address.to.server/api/_**  
-**All methods listen currently on _GET_** 
+Methods can be accessed via following **_GET_** requests to URL **_http://address.to.server/api/_** :  
 
 * [**search**](https://github.com/argoroots/Entu/wiki/API-:-search)
 * [**view**](https://github.com/argoroots/Entu/wiki/API-:-view)
