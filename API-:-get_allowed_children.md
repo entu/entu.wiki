@@ -1,4 +1,3 @@
-
 ## **Provides allowed child-entities for the given entity**
 
 ## **Parameters**
