@@ -5,7 +5,6 @@
 ## Environments
   * [GitHub repository (You are here :)](https://github.com/argoroots/Entu)
   * [Mind Map](http://www.mindmeister.com/maps/show/61427546)
-  * [Live deployment](http://test.entu.ee)
 
 ## Resources
 
