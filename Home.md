@@ -1,1 +1,1 @@
-[### API](https://github.com/argoroots/Entu/wiki/API)
+### [API](https://github.com/argoroots/Entu/wiki/API)
