@@ -5,11 +5,11 @@ Methods can be accessed via following **_GET_** requests:
 * [**/api/exit**](https://github.com/argoroots/Entu/wiki/API-:-exit)
 
 #### Get data
-* [**/api/search**](https://github.com/argoroots/Entu/wiki/API-:-search)
+* [**/api/get_entity_list**](https://github.com/argoroots/Entu/wiki/API-:-get_entity_list)
 * [**/api/get_entity**](https://github.com/argoroots/Entu/wiki/API-:-get_entity)
-* [**/api/get_entity_definition**](https://github.com/argoroots/Entu/wiki/API-:-get_entity_definition)
-* [**/api/get_allowed_chils**](https://github.com/argoroots/Entu/wiki/API-:-get_allowed_chils)
 * [**/api/get_file**](https://github.com/argoroots/Entu/wiki/API-:-get_file)
+* [**/api/get_entity_definition**](https://github.com/argoroots/Entu/wiki/API-:-get_entity_definition)
+* [**/api/get_allowed_childs**](https://github.com/argoroots/Entu/wiki/API-:-get_allowed_childs)
 
 #### Save data
 * [**/api/save_entity**](https://github.com/argoroots/Entu/wiki/API-:-save_entity)
