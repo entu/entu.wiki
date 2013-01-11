@@ -22,7 +22,7 @@ default: none
 ### property_definition_keyname  
 **string**   
 default: none  
-*Type of property (to be created, most likely). Not required if _property_id_ exists*  
+*Type of property (to be created, most likely). Not required if _property_id_ exists.*  
 
 ### property_id  
 **int**   
