@@ -3,5 +3,6 @@ Queries all possible properties that the referenced entity definition can posses
 ## **Parameters**
 
 ### entity_definition_keyname  
-**string** (required)  
+**string**  
+required  
 *Keyname of the entity definition whose properties are desired*
