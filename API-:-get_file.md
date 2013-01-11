@@ -1,28 +1,7 @@
-## **Allows to query a specific entity using its ID.**
+Allows to get a specific file using its ID. Returns file, or 404 if file not found.
 
 ## **Parameters**
 
-### **Required**
-
-**name** : file_id  
-**type** : int 
-**default** : none  
-  
-**description** : ID of the desired file  
-
-file_id can be gained from property's value_file field
-
-***
-
-## **Returns**
-
-**condition** : file_id missing  
-**output** : HTTP status code 400
-
-***
-**condition** : file with given id missing  
-**output** : HTTP status code 404
-
-***
-**condition** : none above  
-**output** : file
+### file_id  
+**int** (required)  
+*ID of the desired file. Can be gained from property's value_file field*
