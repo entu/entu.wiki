@@ -17,7 +17,7 @@ default: none
 ### entity_definition_keyname  
 **string** (allowed values can be gained via get_allowed_children method)  
 default: none  
-*Returns only entities which are of given type*
+*Returns only entities which are of given type.*
 
 ### dataproperty  
 **string** (allowed values can be parsed from get_entity_property method)  
