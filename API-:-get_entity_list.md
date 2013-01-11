@@ -43,4 +43,4 @@ properties can not be explicitly made public - properties are public if their de
 ### session_key
 **string**  
 default: none  
-*Authenticates user by looking up the session_key from session-user table. To get session_key, get_session method must be used. if missing, behaves the same was as if only_public was true.*
+*Authenticates user by looking up the session_key from session-user table. To get session_key, get_session method must be used. if missing, behaves the same was as if only_public was true.*   
