@@ -3,5 +3,6 @@ Provides allowed child-entities for the given entity. Returns JSON formated list
 ## **Parameters**
 
 ### entity_id  
-**int** (required)  
+**int**  
+required  
 *ID of the entity whose child-entities are desired*
