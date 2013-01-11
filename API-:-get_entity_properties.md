@@ -1,26 +1,7 @@
-## **Queries all possible properties that the referenced entity definition can possess.**
+Queries all possible properties that the referenced entity definition can possess. Returns JSON formated list of entity properties, or 404 if no matching entity definition found.
 
 ## **Parameters**
 
-### **Required**
-
-**name** : entity_definition_keyname  
-**type** : string 
-**default** : none  
-  
-**description** : returns allowed properties for the referenced entity definition
-
-***
-
-## **Returns**
-
-**condition** : entity_definition_keyname missing  
-**output** : HTTP status code 400  
-
-***
-**condition** : no properties for specified entity definition  
-**output** : HTTP status code 404  
-
-***
-**condition** : none above  
-**output** : [{property1_fields},...,{propertyN_fields}]  
+### entity_definition_keyname  
+**string** (required)  
+*Keyname of the entity definition whose properties are desired*
