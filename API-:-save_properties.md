@@ -10,7 +10,7 @@ required
 ### session_key  
 **string**  
 required   
-*Links created entity to the user resolved from the session.*
+*Links changed/created properties to the user resolved from the session.*
 
 ## Property dictionary fields
 
