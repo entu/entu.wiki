@@ -1,46 +1,40 @@
-## **Allows to modify/add one or more properties.**
+Allows to modify/add one or more properties. Returns property_id's as JSON list.
 
-## **Parameters**
+## Parameters
 
-### **Required**
+### properties  
+**json** (list of property dictionaries - see below)  
+required  
+*Holds potentially a list of new properties/property modifications.*
 
-**name** : session_key  
-**type** : string  
-**default** : none  
-  
-**description** : used to resolve user from session  
+### session_key  
+**string**  
+required   
+*Links created entity to the user resolved from the session.*
 
-***
+## Property dictionary fields
 
-**name** : properties  
-**type** : [object list in JSON-format](https://github.com/entuapi/entu/wiki/properties_format)  
-**default** : none  
-  
-**description** : holds potentially a list of new properties/property modifications 
+### entity_id  
+**int**  
+default: none  
+*Refers to entity whose property is being modified.*  
 
-***
+### property_definition_keyname  
+**string**   
+default: none  
+*Type of property (to be created, most likely). Not required if _property_id_ exists*  
 
-## **Returns**
+### property_id  
+**int**   
+default: none  
+*ID of the altered property. Not required if _property_definition_keyname_ exists.*  
 
-**condition** : provided session_key can not be resolved into user  
-**output** : HTTP status code 401
+### value  
+default: none  
+*Value of the property.*  
 
-***
-**condition** : provided JSON-format list contains no objects  
-**output** : HTTP status code 400
 
-***
-**condition** : any of JSON-format list's object does not meet the [required fields condition](https://github.com/entuapi/entu/wiki/properties_format)  
-**output** : HTTP status code 400
-
-***
-**condition** : no properties were added/modified  
-**output** : HTTP status code 404
-
-***
-**condition** : JSON-format list is of incorrect syntax and internal server error occurs  
-**output** : HTTP status code 404
-
-***
-**condition** : none above  
-**output** : [$property_id1,...,$property_idN]
+### file  
+**binary**   
+default: none   
+*Name under which a binary file was uploaded, e.g. if HTML file upload form was used, then value of the 'name' tag of the input field.*
