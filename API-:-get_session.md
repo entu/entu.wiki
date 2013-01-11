@@ -1,5 +1,1 @@
-## **Allows to create an authenticated session.**
-
-Current get_session is only designed for browser. It currently redirects user to Facebook login and application confirmation. After success returns:
-
-{'session_key':$session_key}
+Allows to create an authenticated session. If user is not authenticated it redirects to authentication provider (Google, Facebook, …). After user is authenticated returns session_key as JSON dictionary.
