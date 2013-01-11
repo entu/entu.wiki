@@ -5,4 +5,4 @@ Provides allowed child-entities for the given entity. Returns JSON formated list
 ### entity_id  
 **int**  
 required  
-*ID of the entity whose child-entities are desired*
+*ID of the entity whose child-entities are desired.*
