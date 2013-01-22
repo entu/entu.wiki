@@ -1,1 +1,1 @@
-- [Dependancy tree](Formula-:-Dependancy-tree)
+- [Dependancy tree](./Formula-:-Dependancy-tree)
