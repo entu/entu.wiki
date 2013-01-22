@@ -27,6 +27,7 @@ Interesting example: [Kalido Generic Data Modeling](http://www.dama-nj.org/prese
 * **Relationship** - reference to relationship this property belongs to
 * **Language** - if property is specific to any language, name of that language is put here. When left empty the value of property is considered language agnostic
 * **Ordinal** - In case of list-property values of list are ordered
+* **Formula** - Value is calculated from formula, if PropertyDefinition says it to
 * **Value** - Different types of values could be stored here:
   * string
   * text
@@ -43,6 +44,8 @@ Interesting example: [Kalido Generic Data Modeling](http://www.dama-nj.org/prese
 * **Entity Definition** - entity is mainly described by describing it's properties
 * **Data Property Name** - keyword that can be used in formatstrings and formulas
 * **Data Type** - one of 'boolean', 'counter', 'counter_value', 'date', 'datetime', 'file', 'integer', 'reference', 'string', 'text'
+* **Formula** - boolean indicating, if value of property should be calculated
+* **Executable** - if true, then formula gets (re)calculated only if explicitly demanded by user or system mechanisms
 * **Default Value**
 * **Fieldset** - properties could be grouped on forms
 * **Label**
