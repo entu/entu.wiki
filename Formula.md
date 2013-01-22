@@ -1,3 +1,3 @@
+- [Formulas and Executables](./Formula-:-Formulas-and-Executables)
 - [Dependancy tree](./Formula-:-Dependancy-tree)
-- [Dependancy tree](./Formula-:-Formulas-and-Executables)
-- [Dependancy tree](./Formula-:-Functions)
+- [Functions](./Formula-:-Functions)
