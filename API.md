@@ -1,4 +1,4 @@
-**This is obsolete!** API 2.0 documentation is [here](https://github.com/argoroots/Entu/blob/develop/API.md)
+**This is obsolete!** API 2.0 documentation is [here](https://github.com/argoroots/Entu/blob/master/API.md)
 
 
 
